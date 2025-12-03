@@ -27,19 +27,19 @@ logging.basicConfig(
 # ====================================================================
 
 # ⚠️ يجب استبدال التوكن بـ Telegram Bot Token الخاص بك
-TOKEN = "7868200495:AAG-iCWbG_fLlCtR1fnBxfisgYzKYhD4468" # ❌ يجب تغيير هذا الرمز
+TOKEN = "8536225839:AAFwtV7z40ZWrCC1MAjhkfspECpvAH1jjDs" # ❌ يجب تغيير هذا الرمز
 DB_NAME = 'housing_complex.db' 
 HOUSING_DATA_FILE = 'housing_data.json' 
 CONFIG_FILE = 'bot_config.json' # ملف جديد لحفظ إعدادات البوت
 MONTHLY_FEE = 25000 
 
 # 🌟 تعريف الأدوار والقناة/المجموعة
-SUPER_ADMIN_ID = 7769271031 # ⚠️ ضع ID المسؤول الأعلى هنا
+SUPER_ADMIN_ID = 7965479590 # ⚠️ ضع ID المسؤول الأعلى هنا
 ASSISTANT_IDS = [
     758818091,
     5858291662,
     7769271031,
-    7527266943
+    
 ]# ⚠️ ضع IDs المساعدين هنا
 ASSISTANT_GROUP_ID = None # سيتم تحميله أو تحديده عبر أمر /chat
 
